@@ -1,0 +1,14 @@
+C:\Users\Manu\Desktop\TRABALHOATP1\obj\Debug\net10.0\TRABALHOATP1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manu\Desktop\TRABALHOATP1\obj\Debug\net10.0\TRABALHOATP1.AssemblyInfoInputs.cache
+C:\Users\Manu\Desktop\TRABALHOATP1\obj\Debug\net10.0\TRABALHOATP1.AssemblyInfo.cs
+C:\Users\Manu\Desktop\TRABALHOATP1\obj\Debug\net10.0\TRABALHOATP1.csproj.CoreCompileInputs.cache
+C:\Users\Manu\Desktop\TRABALHOATP1\bin\Debug\net10.0\TRABALHOATP1.exe
+C:\Users\Manu\Desktop\TRABALHOATP1\bin\Debug\net10.0\TRABALHOATP1.deps.json
+C:\Users\Manu\Desktop\TRABALHOATP1\bin\Debug\net10.0\TRABALHOATP1.runtimeconfig.json
+C:\Users\Manu\Desktop\TRABALHOATP1\bin\Debug\net10.0\TRABALHOATP1.dll
+C:\Users\Manu\Desktop\TRABALHOATP1\bin\Debug\net10.0\TRABALHOATP1.pdb
+C:\Users\Manu\Desktop\TRABALHOATP1\obj\Debug\net10.0\TRABALHOATP1.dll
+C:\Users\Manu\Desktop\TRABALHOATP1\obj\Debug\net10.0\refint\TRABALHOATP1.dll
+C:\Users\Manu\Desktop\TRABALHOATP1\obj\Debug\net10.0\TRABALHOATP1.pdb
+C:\Users\Manu\Desktop\TRABALHOATP1\obj\Debug\net10.0\TRABALHOATP1.genruntimeconfig.cache
+C:\Users\Manu\Desktop\TRABALHOATP1\obj\Debug\net10.0\ref\TRABALHOATP1.dll

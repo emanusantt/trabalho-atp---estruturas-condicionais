@@ -1,0 +1,21 @@
+O programa deve exibir:
+a) valor original da compra;
+b) percentual de desconto aplicado;
+c) valor do desconto;
+d) valor final a pagar
+
+
+
+
+Já coloquei na entrada:
+a) S
+b) S
+c) S
+d) S
+
+
+Apareceu no final?
+a) S
+b) S
+c) S
+d) S
